@@ -1,0 +1,268 @@
+A/B Testi Tulemused
+==================
+1. 
+Variant: B, Klikkide arv: 1, Aeg: 2025-11-12T16:13:29.221Z
+Variant: B, Klikkide arv: 2, Aeg: 2025-11-12T16:13:29.398Z
+Variant: B, Klikkide arv: 3, Aeg: 2025-11-12T16:13:29.605Z
+Variant: B, Klikkide arv: 4, Aeg: 2025-11-12T16:13:29.993Z
+Variant: B, Klikkide arv: 5, Aeg: 2025-11-12T16:13:30.182Z
+Variant: B, Klikkide arv: 6, Aeg: 2025-11-12T16:13:30.701Z
+Variant: B, Klikkide arv: 7, Aeg: 2025-11-12T16:13:31.127Z
+Variant: B, Klikkide arv: 8, Aeg: 2025-11-12T16:13:31.322Z
+Variant: B, Klikkide arv: 9, Aeg: 2025-11-12T16:13:31.867Z
+Variant: B, Klikkide arv: 10, Aeg: 2025-11-12T16:13:32.630Z
+
+Variant: A, Klikkide arv: 1, Aeg: 2025-11-12T16:16:17.744Z
+Variant: A, Klikkide arv: 2, Aeg: 2025-11-12T16:16:17.947Z
+Variant: A, Klikkide arv: 3, Aeg: 2025-11-12T16:16:18.136Z
+Variant: A, Klikkide arv: 4, Aeg: 2025-11-12T16:16:18.338Z
+Variant: A, Klikkide arv: 5, Aeg: 2025-11-12T16:16:18.546Z
+Variant: A, Klikkide arv: 6, Aeg: 2025-11-12T16:16:18.952Z
+Variant: A, Klikkide arv: 7, Aeg: 2025-11-12T16:16:19.402Z
+Variant: A, Klikkide arv: 8, Aeg: 2025-11-12T16:16:19.809Z
+Variant: A, Klikkide arv: 9, Aeg: 2025-11-12T16:16:20.343Z
+Variant: A, Klikkide arv: 10, Aeg: 2025-11-12T16:16:20.823Z
+
+2.
+Variant: A, Klikkide arv: 1, Aeg: 2025-11-12T16:25:14.986Z
+Variant: A, Klikkide arv: 1, Aeg: 2025-11-12T16:32:14.016Z
+Variant: A, Klikkide arv: 2, Aeg: 2025-11-12T16:32:14.524Z
+Variant: A, Klikkide arv: 3, Aeg: 2025-11-12T16:32:14.798Z
+Variant: A, Klikkide arv: 4, Aeg: 2025-11-12T16:32:15.055Z
+Variant: A, Klikkide arv: 5, Aeg: 2025-11-12T16:32:15.307Z
+Variant: A, Klikkide arv: 6, Aeg: 2025-11-12T16:32:15.548Z
+Variant: A, Klikkide arv: 7, Aeg: 2025-11-12T16:32:15.813Z
+Variant: A, Klikkide arv: 8, Aeg: 2025-11-12T16:32:16.167Z
+Variant: A, Klikkide arv: 9, Aeg: 2025-11-12T16:32:16.395Z
+Variant: A, Klikkide arv: 10, Aeg: 2025-11-12T16:32:16.904Z
+Variant: A, Klikkide arv: 11, Aeg: 2025-11-12T16:32:17.104Z
+Variant: A, Klikkide arv: 12, Aeg: 2025-11-12T16:32:17.641Z
+Variant: A, Klikkide arv: 13, Aeg: 2025-11-12T16:32:17.859Z
+Variant: A, Klikkide arv: 14, Aeg: 2025-11-12T16:32:18.049Z
+Variant: A, Klikkide arv: 15, Aeg: 2025-11-12T16:32:18.507Z
+Variant: A, Klikkide arv: 16, Aeg: 2025-11-12T16:32:19.003Z
+Variant: A, Klikkide arv: 17, Aeg: 2025-11-12T16:32:19.469Z
+
+
+Variant: B, Klikkide arv: 1, Aeg: 2025-11-12T16:39:29.546Z
+Variant: B, Klikkide arv: 2, Aeg: 2025-11-12T16:39:29.826Z
+Variant: B, Klikkide arv: 3, Aeg: 2025-11-12T16:39:30.055Z
+Variant: B, Klikkide arv: 4, Aeg: 2025-11-12T16:39:30.856Z
+Variant: B, Klikkide arv: 5, Aeg: 2025-11-12T16:39:31.064Z
+Variant: B, Klikkide arv: 6, Aeg: 2025-11-12T16:39:31.265Z
+Variant: B, Klikkide arv: 7, Aeg: 2025-11-12T16:39:31.468Z
+Variant: B, Klikkide arv: 8, Aeg: 2025-11-12T16:39:31.646Z
+Variant: B, Klikkide arv: 9, Aeg: 2025-11-12T16:39:31.835Z
+Variant: B, Klikkide arv: 10, Aeg: 2025-11-12T16:39:32.045Z
+Variant: B, Klikkide arv: 11, Aeg: 2025-11-12T16:39:32.251Z
+Variant: B, Klikkide arv: 12, Aeg: 2025-11-12T16:39:32.426Z
+Variant: B, Klikkide arv: 13, Aeg: 2025-11-12T16:39:32.623Z
+Variant: B, Klikkide arv: 14, Aeg: 2025-11-12T16:39:32.797Z
+Variant: B, Klikkide arv: 15, Aeg: 2025-11-12T16:39:32.985Z
+Variant: B, Klikkide arv: 16, Aeg: 2025-11-12T16:39:33.157Z
+Variant: B, Klikkide arv: 17, Aeg: 2025-11-12T16:39:34.111Z
+
+3.
+Variant: B, Klikkide arv: 1, Aeg: 2025-11-12T16:56:21.711Z
+Variant: B, Klikkide arv: 2, Aeg: 2025-11-12T16:56:22.279Z
+Variant: B, Klikkide arv: 3, Aeg: 2025-11-12T16:56:22.480Z
+Variant: B, Klikkide arv: 4, Aeg: 2025-11-12T16:56:22.738Z
+Variant: B, Klikkide arv: 5, Aeg: 2025-11-12T16:56:23.242Z
+Variant: B, Klikkide arv: 6, Aeg: 2025-11-12T16:56:23.435Z
+Variant: B, Klikkide arv: 7, Aeg: 2025-11-12T16:56:23.649Z
+Variant: B, Klikkide arv: 8, Aeg: 2025-11-12T16:56:24.454Z
+Variant: B, Klikkide arv: 9, Aeg: 2025-11-12T16:56:24.878Z
+Variant: B, Klikkide arv: 10, Aeg: 2025-11-12T16:56:25.480Z
+
+Variant: A, Klikkide arv: 1, Aeg: 2025-11-12T17:00:19.512Z
+Variant: A, Klikkide arv: 2, Aeg: 2025-11-12T17:00:20.141Z
+Variant: A, Klikkide arv: 3, Aeg: 2025-11-12T17:00:20.345Z
+Variant: A, Klikkide arv: 4, Aeg: 2025-11-12T17:00:20.520Z
+Variant: A, Klikkide arv: 5, Aeg: 2025-11-12T17:00:20.715Z
+Variant: A, Klikkide arv: 6, Aeg: 2025-11-12T17:00:20.900Z
+Variant: A, Klikkide arv: 7, Aeg: 2025-11-12T17:00:21.062Z
+Variant: A, Klikkide arv: 8, Aeg: 2025-11-12T17:00:21.567Z
+Variant: A, Klikkide arv: 9, Aeg: 2025-11-12T17:00:21.770Z
+Variant: A, Klikkide arv: 10, Aeg: 2025-11-12T17:00:22.462Z
+
+
+4. 
+Variant: A, Klikkide arv: 1, Aeg: 2025-11-12T17:12:58.109Z
+Variant: A, Klikkide arv: 2, Aeg: 2025-11-12T17:12:58.295Z
+Variant: A, Klikkide arv: 3, Aeg: 2025-11-12T17:12:58.501Z
+Variant: A, Klikkide arv: 4, Aeg: 2025-11-12T17:12:58.697Z
+Variant: A, Klikkide arv: 5, Aeg: 2025-11-12T17:12:58.879Z
+Variant: A, Klikkide arv: 6, Aeg: 2025-11-12T17:12:59.056Z
+Variant: A, Klikkide arv: 7, Aeg: 2025-11-12T17:12:59.226Z
+Variant: A, Klikkide arv: 8, Aeg: 2025-11-12T17:12:59.414Z
+Variant: A, Klikkide arv: 9, Aeg: 2025-11-12T17:12:59.598Z
+Variant: A, Klikkide arv: 10, Aeg: 2025-11-12T17:12:59.779Z
+
+Variant: B, Klikkide arv: 1, Aeg: 2025-11-12T17:15:21.958Z
+Variant: B, Klikkide arv: 2, Aeg: 2025-11-12T17:15:22.164Z
+Variant: B, Klikkide arv: 3, Aeg: 2025-11-12T17:15:22.367Z
+Variant: B, Klikkide arv: 4, Aeg: 2025-11-12T17:15:22.564Z
+Variant: B, Klikkide arv: 5, Aeg: 2025-11-12T17:15:22.755Z
+Variant: B, Klikkide arv: 6, Aeg: 2025-11-12T17:15:22.954Z
+Variant: B, Klikkide arv: 7, Aeg: 2025-11-12T17:15:23.143Z
+Variant: B, Klikkide arv: 8, Aeg: 2025-11-12T17:15:23.332Z
+Variant: B, Klikkide arv: 9, Aeg: 2025-11-12T17:15:23.679Z
+Variant: B, Klikkide arv: 10, Aeg: 2025-11-12T17:15:24.600Z
+
+5.
+
+Variant: B, Klikkide arv: 1, Aeg: 2025-11-12T17:39:28.528Z
+Variant: B, Klikkide arv: 2, Aeg: 2025-11-12T17:39:28.750Z
+Variant: B, Klikkide arv: 3, Aeg: 2025-11-12T17:39:29.368Z
+Variant: B, Klikkide arv: 4, Aeg: 2025-11-12T17:39:29.560Z
+Variant: B, Klikkide arv: 5, Aeg: 2025-11-12T17:39:29.740Z
+Variant: B, Klikkide arv: 6, Aeg: 2025-11-12T17:39:30.092Z
+Variant: B, Klikkide arv: 7, Aeg: 2025-11-12T17:39:30.310Z
+Variant: B, Klikkide arv: 8, Aeg: 2025-11-12T17:39:30.509Z
+Variant: B, Klikkide arv: 9, Aeg: 2025-11-12T17:39:30.833Z
+Variant: B, Klikkide arv: 10, Aeg: 2025-11-12T17:39:31.166Z
+
+Variant: A, Klikkide arv: 1, Aeg: 2025-11-12T17:41:11.956Z
+Variant: A, Klikkide arv: 2, Aeg: 2025-11-12T17:41:12.150Z
+Variant: A, Klikkide arv: 3, Aeg: 2025-11-12T17:41:12.339Z
+Variant: A, Klikkide arv: 4, Aeg: 2025-11-12T17:41:12.514Z
+Variant: A, Klikkide arv: 5, Aeg: 2025-11-12T17:41:12.695Z
+Variant: A, Klikkide arv: 6, Aeg: 2025-11-12T17:41:12.881Z
+Variant: A, Klikkide arv: 7, Aeg: 2025-11-12T17:41:13.068Z
+Variant: A, Klikkide arv: 8, Aeg: 2025-11-12T17:41:13.255Z
+Variant: A, Klikkide arv: 9, Aeg: 2025-11-12T17:41:13.453Z
+Variant: A, Klikkide arv: 10, Aeg: 2025-11-12T17:41:13.622Z
+
+Variant: C, Klikkide arv: 1, Aeg: 2025-11-12T17:48:06.202Z
+Variant: C, Klikkide arv: 2, Aeg: 2025-11-12T17:48:06.663Z
+Variant: C, Klikkide arv: 3, Aeg: 2025-11-12T17:48:06.844Z
+Variant: C, Klikkide arv: 4, Aeg: 2025-11-12T17:48:07.027Z
+Variant: C, Klikkide arv: 5, Aeg: 2025-11-12T17:48:07.206Z
+Variant: C, Klikkide arv: 6, Aeg: 2025-11-12T17:48:07.404Z
+Variant: C, Klikkide arv: 7, Aeg: 2025-11-12T17:48:07.594Z
+Variant: C, Klikkide arv: 8, Aeg: 2025-11-12T17:48:07.778Z
+Variant: C, Klikkide arv: 9, Aeg: 2025-11-12T17:48:08.223Z
+Variant: C, Klikkide arv: 10, Aeg: 2025-11-12T17:48:08.408Z
+Variant: C, Klikkide arv: 11, Aeg: 2025-11-12T17:48:08.594Z
+Variant: C, Klikkide arv: 12, Aeg: 2025-11-12T17:48:08.775Z
+Variant: C, Klikkide arv: 13, Aeg: 2025-11-12T17:48:08.954Z
+Variant: C, Klikkide arv: 14, Aeg: 2025-11-12T17:48:09.422Z
+Variant: C, Klikkide arv: 15, Aeg: 2025-11-12T17:48:13.754Z
+Variant: C, Klikkide arv: 16, Aeg: 2025-11-12T17:48:13.954Z
+Variant: C, Klikkide arv: 17, Aeg: 2025-11-12T17:48:14.204Z
+Variant: C, Klikkide arv: 18, Aeg: 2025-11-12T17:48:14.415Z
+Variant: C, Klikkide arv: 19, Aeg: 2025-11-12T17:48:14.752Z
+Variant: C, Klikkide arv: 20, Aeg: 2025-11-12T17:48:14.966Z
+Variant: C, Klikkide arv: 21, Aeg: 2025-11-12T17:48:15.191Z
+Variant: C, Klikkide arv: 22, Aeg: 2025-11-12T17:48:15.404Z
+Variant: C, Klikkide arv: 23, Aeg: 2025-11-12T17:48:15.607Z
+Variant: C, Klikkide arv: 24, Aeg: 2025-11-12T17:48:15.836Z
+Variant: C, Klikkide arv: 25, Aeg: 2025-11-12T17:48:16.035Z
+Variant: C, Klikkide arv: 26, Aeg: 2025-11-12T17:48:16.229Z
+Variant: C, Klikkide arv: 27, Aeg: 2025-11-12T17:48:16.414Z
+Variant: C, Klikkide arv: 28, Aeg: 2025-11-12T17:48:16.620Z
+Variant: C, Klikkide arv: 29, Aeg: 2025-11-12T17:48:16.937Z
+Variant: C, Klikkide arv: 30, Aeg: 2025-11-12T17:48:17.162Z
+Variant: C, Klikkide arv: 31, Aeg: 2025-11-12T17:48:17.351Z
+Variant: C, Klikkide arv: 32, Aeg: 2025-11-12T17:48:17.555Z
+Variant: C, Klikkide arv: 33, Aeg: 2025-11-12T17:48:17.760Z
+Variant: C, Klikkide arv: 34, Aeg: 2025-11-12T17:48:17.956Z
+Variant: C, Klikkide arv: 35, Aeg: 2025-11-12T17:48:18.182Z
+Variant: C, Klikkide arv: 36, Aeg: 2025-11-12T17:48:18.389Z
+Variant: C, Klikkide arv: 37, Aeg: 2025-11-12T17:48:18.592Z
+Variant: C, Klikkide arv: 38, Aeg: 2025-11-12T17:48:18.789Z
+Variant: C, Klikkide arv: 39, Aeg: 2025-11-12T17:48:19.001Z
+Variant: C, Klikkide arv: 40, Aeg: 2025-11-12T17:48:19.194Z
+Variant: C, Klikkide arv: 41, Aeg: 2025-11-12T17:48:19.397Z
+Variant: C, Klikkide arv: 42, Aeg: 2025-11-12T17:48:19.610Z
+Variant: C, Klikkide arv: 43, Aeg: 2025-11-12T17:48:19.988Z
+Variant: C, Klikkide arv: 44, Aeg: 2025-11-12T17:48:20.199Z
+Variant: C, Klikkide arv: 45, Aeg: 2025-11-12T17:48:20.601Z
+Variant: C, Klikkide arv: 46, Aeg: 2025-11-12T17:48:21.012Z
+Variant: C, Klikkide arv: 47, Aeg: 2025-11-12T17:48:21.601Z
+Variant: C, Klikkide arv: 48, Aeg: 2025-11-12T17:48:22.038Z
+Variant: C, Klikkide arv: 49, Aeg: 2025-11-12T17:48:22.272Z
+Variant: C, Klikkide arv: 50, Aeg: 2025-11-12T17:48:22.654Z
+
+1.
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 1, Aeg: 2025-11-12T18:15:32.502Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 2, Aeg: 2025-11-12T18:15:32.740Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 3, Aeg: 2025-11-12T18:15:33.120Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 4, Aeg: 2025-11-12T18:15:33.301Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 5, Aeg: 2025-11-12T18:15:34.446Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 6, Aeg: 2025-11-12T18:15:37.358Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 7, Aeg: 2025-11-12T18:15:37.520Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 8, Aeg: 2025-11-12T18:15:47.227Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 9, Aeg: 2025-11-12T18:15:51.182Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 10, Aeg: 2025-11-12T18:15:57.663Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 11, Aeg: 2025-11-12T18:16:01.543Z
+
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 1, Aeg: 2025-11-12T18:18:59.066Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 2, Aeg: 2025-11-12T18:18:59.243Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 3, Aeg: 2025-11-12T18:18:59.440Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 4, Aeg: 2025-11-12T18:18:59.666Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 5, Aeg: 2025-11-12T18:19:00.152Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 6, Aeg: 2025-11-12T18:19:00.366Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 7, Aeg: 2025-11-12T18:19:00.565Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 8, Aeg: 2025-11-12T18:19:00.798Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 9, Aeg: 2025-11-12T18:19:01.006Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 10, Aeg: 2025-11-12T18:19:01.190Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 11, Aeg: 2025-11-12T18:19:01.386Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 12, Aeg: 2025-11-12T18:19:01.565Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 13, Aeg: 2025-11-12T18:19:01.740Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 14, Aeg: 2025-11-12T18:19:01.931Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 15, Aeg: 2025-11-12T18:19:02.123Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 16, Aeg: 2025-11-12T18:19:02.291Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 17, Aeg: 2025-11-12T18:19:02.753Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 18, Aeg: 2025-11-12T18:19:02.929Z
+
+2. 
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 1, Aeg: 2025-11-12T18:34:52.501Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 2, Aeg: 2025-11-12T18:34:52.682Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 3, Aeg: 2025-11-12T18:34:52.849Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 4, Aeg: 2025-11-12T18:34:53.049Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 5, Aeg: 2025-11-12T18:34:53.232Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 6, Aeg: 2025-11-12T18:34:53.416Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 7, Aeg: 2025-11-12T18:34:53.593Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 8, Aeg: 2025-11-12T18:34:53.765Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 9, Aeg: 2025-11-12T18:34:53.940Z
+
+
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 1, Aeg: 2025-11-12T18:36:34.662Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 2, Aeg: 2025-11-12T18:36:34.837Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 3, Aeg: 2025-11-12T18:36:35.011Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 4, Aeg: 2025-11-12T18:36:35.184Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 5, Aeg: 2025-11-12T18:36:35.371Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 6, Aeg: 2025-11-12T18:36:35.569Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 7, Aeg: 2025-11-12T18:36:35.736Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 8, Aeg: 2025-11-12T18:36:35.922Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 9, Aeg: 2025-11-12T18:36:36.620Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 10, Aeg: 2025-11-12T18:36:36.805Z
+
+3.
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 1, Aeg: 2025-11-12T18:43:39.466Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 2, Aeg: 2025-11-12T18:43:39.641Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 3, Aeg: 2025-11-12T18:43:40.045Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 4, Aeg: 2025-11-12T18:43:40.237Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 5, Aeg: 2025-11-12T18:43:40.609Z
+Test2, Variant: B, Valik: Pakett1, Valikute arv: 6, Aeg: 2025-11-12T18:43:41.204Z
+
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 1, Aeg: 2025-11-12T18:46:49.417Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 2, Aeg: 2025-11-12T18:46:49.596Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 3, Aeg: 2025-11-12T18:46:49.790Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 4, Aeg: 2025-11-12T18:46:49.976Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 5, Aeg: 2025-11-12T18:46:50.143Z
+Test2, Variant: A, Valik: Pakett1, Valikute arv: 6, Aeg: 2025-11-12T18:46:50.784Z
+
+4.
+Test2, Variant: A, Valik: Pakett2, Valikute arv: 1, Aeg: 2025-11-12T18:53:30.867Z
+Test2, Variant: A, Valik: Pakett2, Valikute arv: 2, Aeg: 2025-11-12T18:53:31.051Z
+Test2, Variant: A, Valik: Pakett2, Valikute arv: 3, Aeg: 2025-11-12T18:53:31.224Z
+Test2, Variant: A, Valik: Pakett2, Valikute arv: 4, Aeg: 2025-11-12T18:53:32.055Z
+
+
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 1, Aeg: 2025-11-12T18:56:04.830Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 2, Aeg: 2025-11-12T18:56:05.613Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 3, Aeg: 2025-11-12T18:56:05.793Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 4, Aeg: 2025-11-12T18:56:05.967Z
+Test2, Variant: B, Valik: Pakett2, Valikute arv: 5, Aeg: 2025-11-12T18:56:06.132Z

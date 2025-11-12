@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A/B Test - Variant B</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Variant B - Test</h1>
+        <p>See on testi variant B. Proovi klikkida allolevat nuppu!</p>
+        <div class="test-area">
+            <div class="button-b-container">
+                <button id="testButton" class="btn btn-variant-b" data-variant="B">
+                    Alusta nüüd (Variant B)
+                </button>
+            </div>
+        </div>
+        <div id="clickCount" class="click-counter">
+            Klõpsatud: <span id="count">0</span> korda
+        </div>
+        <div class="info">
+            <p>Variant: <strong>B</strong></p>
+            <p>Klikkide arv: <strong id="clicks">0</strong></p>
+        </div>
+        <button id="backBtn" class="btn btn-secondary">Tagasi avalehele</button>
+    </div>
+    <script src="ab-test.js"></script>
+</body>
+</html>
+
